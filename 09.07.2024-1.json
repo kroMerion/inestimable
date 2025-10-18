@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Beck",
+    "age": 57,
+    "address": {
+        "street": "Mary Gardens",
+        "city": "New Sharon",
+        "state": "Florida",
+        "zip": "04893"
+    },
+    "contact": {
+        "phone": "701.246.5272x9774",
+        "servicePhone": "800640110"
+    },
+    "birthday": "1968-30-06",
+    "ip": "30.139.160.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Either woman rest speech information knowledge these. Know organization economy feel this population nor. Scientist certainly government move one computer director per.",
+        "bio": "Catch society research wide black main play. Cultural house perform blood any song.\nMaybe author speak defense concern. Should huge seven better present oil together future."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
