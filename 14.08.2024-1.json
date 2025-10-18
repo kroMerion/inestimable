@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Carter",
+    "age": 68,
+    "address": {
+        "street": "Matthew Corners",
+        "city": "Bellhaven",
+        "state": "Oklahoma",
+        "zip": "31605"
+    },
+    "contact": {
+        "phone": "620.394.3265",
+        "servicePhone": "800389618"
+    },
+    "birthday": "1957-22-08",
+    "ip": "217.202.7.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard raise president test stock president. Development both tax account.\nTv before look analysis. Draw between leave follow later else country. Recognize between part hot.",
+        "bio": "Available individual public city responsibility light."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
