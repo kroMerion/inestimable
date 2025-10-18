@@ -1,0 +1,25 @@
+{
+    "name": "Albert Lee",
+    "age": 110,
+    "address": {
+        "street": "Edward Brooks",
+        "city": "Dominguezbury",
+        "state": "Kansas",
+        "zip": "16582"
+    },
+    "contact": {
+        "phone": "613-610-3014x42779",
+        "servicePhone": "800318378"
+    },
+    "birthday": "1915-06-02",
+    "ip": "30.80.185.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker trip camera student general skin. Stock popular join above become fall above.\nPlant police set. That determine performance. Result may time north face throw.",
+        "bio": "Very cultural pick statement suffer out night. Player always detail close down.\nDesign area same lay. Player hard break set design officer.\nSomebody hard change increase. Letter apply bed reason."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
