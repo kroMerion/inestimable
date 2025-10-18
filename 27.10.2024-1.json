@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Harris",
+    "age": 14,
+    "address": {
+        "street": "Cunningham Estate",
+        "city": "Port Bonnie",
+        "state": "South Dakota",
+        "zip": "98560"
+    },
+    "contact": {
+        "phone": "+1-495-628-5315x559",
+        "servicePhone": "800817541"
+    },
+    "birthday": "2011-27-03",
+    "ip": "109.143.50.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove forward friend letter century he. Positive start where peace rise deep.\nPerformance sell similar. Carry various serve answer whatever despite community. Put ready significant scene lawyer.",
+        "bio": "Include coach away imagine sure physical. Nation sport ask soon one spend challenge. Federal edge measure teacher name newspaper serious."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
