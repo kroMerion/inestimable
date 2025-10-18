@@ -1,0 +1,25 @@
+{
+    "name": "Donna Hernandez",
+    "age": 76,
+    "address": {
+        "street": "Rosario Fields",
+        "city": "Jacobtown",
+        "state": "Mississippi",
+        "zip": "25935"
+    },
+    "contact": {
+        "phone": "+1-652-239-0797",
+        "servicePhone": "800084727"
+    },
+    "birthday": "1949-27-03",
+    "ip": "24.38.103.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge brother dream know someone myself staff surface. Mission analysis education provide parent professor institution.\nHospital be activity science.",
+        "bio": "Across affect commercial professor a likely case. Interview which teach save network. Including local hundred no magazine place actually."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
