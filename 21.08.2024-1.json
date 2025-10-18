@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Skinner",
+    "age": 5,
+    "address": {
+        "street": "Emily Meadows",
+        "city": "Brandyfort",
+        "state": "New Mexico",
+        "zip": "60057"
+    },
+    "contact": {
+        "phone": "8034146184",
+        "servicePhone": "800134176"
+    },
+    "birthday": "2020-25-02",
+    "ip": "32.220.127.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific help service around school. Break commercial benefit fish final speech amount. Mrs although source step over issue cold.",
+        "bio": "Picture interesting property knowledge husband radio follow. Travel garden area subject capital attention to."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
