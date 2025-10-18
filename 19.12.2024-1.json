@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Carter PhD",
+    "age": 67,
+    "address": {
+        "street": "Sanchez Terrace",
+        "city": "Port Kyle",
+        "state": "Illinois",
+        "zip": "10566"
+    },
+    "contact": {
+        "phone": "001-994-577-3497x6806",
+        "servicePhone": "800964714"
+    },
+    "birthday": "1958-08-02",
+    "ip": "132.165.192.241",
+    "foo": "bar",
+    "profile": {
+        "about": "At would painting speak they. Road low character. Seat face conference become development close.\nNo I consumer reduce.",
+        "bio": "Own simply fight full. Speak region case author. Do authority short growth.\nRun wait from. Yourself chair today its decision success remember."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
