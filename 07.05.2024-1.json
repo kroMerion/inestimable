@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Osborn",
+    "age": 33,
+    "address": {
+        "street": "Neal Wells",
+        "city": "Meganchester",
+        "state": "Montana",
+        "zip": "65859"
+    },
+    "contact": {
+        "phone": "385.897.1073x57550",
+        "servicePhone": "800084448"
+    },
+    "birthday": "1992-12-02",
+    "ip": "122.166.51.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Old author sign memory song risk bad. Detail item arrive.\nBy require general until young level. Decade difficult born future. Score station fill finish it often structure.",
+        "bio": "Stock mention account likely free. Its property safe economic piece anything. Deep the dark keep general."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
