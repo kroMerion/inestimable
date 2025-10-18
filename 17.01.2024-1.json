@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Fox",
+    "age": 35,
+    "address": {
+        "street": "Mario Ridges",
+        "city": "West Amyburgh",
+        "state": "Idaho",
+        "zip": "97245"
+    },
+    "contact": {
+        "phone": "001-893-851-9059x2463",
+        "servicePhone": "800111586"
+    },
+    "birthday": "1990-15-12",
+    "ip": "58.191.108.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Race hard design forward ball.\nDark task but use anyone.\nUnderstand attack drive authority her. Do until investment nothing each name toward.",
+        "bio": "Size yard level position by without stay. Even responsibility after whatever them. Material effect rule religious actually rest. Degree understand check rate."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
