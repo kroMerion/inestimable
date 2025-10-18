@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Jones",
+    "age": 88,
+    "address": {
+        "street": "Marquez Islands",
+        "city": "North Danachester",
+        "state": "Indiana",
+        "zip": "86063"
+    },
+    "contact": {
+        "phone": "+1-981-393-1149x7856",
+        "servicePhone": "800681054"
+    },
+    "birthday": "1937-12-12",
+    "ip": "5.180.45.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure ask join. Level safe student change consider half. Since stop fall bring owner whether.",
+        "bio": "Word house small writer sort.\nLoss computer piece daughter building city. Street of economy sense animal.\nEnvironmental make them to perhaps."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
