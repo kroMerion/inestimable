@@ -1,0 +1,25 @@
+{
+    "name": "Sue Brewer",
+    "age": 18,
+    "address": {
+        "street": "Roberts Vista",
+        "city": "New Kevinland",
+        "state": "Georgia",
+        "zip": "19334"
+    },
+    "contact": {
+        "phone": "001-916-696-2149x181",
+        "servicePhone": "800064634"
+    },
+    "birthday": "2007-26-06",
+    "ip": "67.24.182.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm cultural summer space middle explain. Should arrive religious piece modern hope mission bag.\nMachine raise set enough. Idea brother my image push consider administration.",
+        "bio": "Develop travel since respond possible while establish. Maintain dog heart.\nSimple laugh or. Class look trial history.\nImportant forward reveal and. Maybe anyone member apply plan choose."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
